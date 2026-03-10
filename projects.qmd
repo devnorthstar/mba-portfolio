@@ -1,0 +1,70 @@
+---
+title: "Projects"
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+```{=html}
+<!-- PROJECTS HERO -->
+<div class="projects-hero">
+  <div class="container-lg">
+    <p class="section-label">Selected Work</p>
+    <h1 class="section-title">Current Case Study &<br><em>Project</em></h1>
+    <div class="gold-line"></div>
+    <p style="color:var(--ivory-muted); max-width:560px; font-size:0.92rem; line-height:1.8;">
+      A curated selection of strategy projects, financial analyses, and 
+      consulting engagements from my MBA and professional career.
+    </p>
+  </div>
+</div>
+
+<!-- PROJECTS GRID -->
+<div class="container-lg">
+  <div class="projects-grid">
+
+    <!-- FEATURED PROJECT -->
+    <div class="project-card featured-project">
+      <div class="project-body">
+        <p class="project-category">Featured · Globe-Gen Strategy
+        <h2 class="project-title">Hybrid Net Metering Pilot Program:<br>Brazilian Market</h2>
+        <p class="project-desc">
+          Strategized a pilot program for hybrid net metering in the Brazilian market, focusing on regulatory compliance and stakeholder engagement.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+          <span class="tag">Internal and External Analysis</span>
+          <span class="tag">Recommendations</span>
+          <span class="tag">Implementation</span>
+          <span class="tag">Risk & Mitigation</span>
+        </div>
+        <div class="project-outcomes">
+          <div class="outcome-grid">
+            <div>
+              <span class="outcome-val">100</span>
+              <span class="outcome-lab">Companies</span>
+            </div>
+            <div>
+              <span class="outcome-val">18%</span>
+              <span class="outcome-lab">Synergy Upside</span>
+            </div>
+            <div>
+              <span class="outcome-val">3</span>
+              <span class="outcome-lab">Geographies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-visual">G&G</div>
+    </div>
+
+   
+
+  <div style="text-align:center; padding:4rem 0;">
+    <p style="font-family:var(--font-mono); font-size:0.72rem; color:var(--ivory-muted); letter-spacing:0.15em; margin-bottom:1.5rem;">
+      INTERESTED IN COLLABORATING?
+    </p>
+    <a href="contact.html" class="btn-gold">Get In Touch</a>
+  </div>
+</div>
+```

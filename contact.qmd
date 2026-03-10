@@ -1,0 +1,219 @@
+---
+title: "Contact"
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+```{=html}
+<script>
+function handleSubmit(event) {
+  event.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const form = document.getElementById('contact-form');
+  const success = document.getElementById('form-success');
+  const successName = document.getElementById('success-name');
+
+  if (!name) return;
+
+  successName.textContent = name.split(' ')[0];
+  form.style.display = 'none';
+  success.classList.add('visible');
+}
+
+function updateGreeting() {
+  const hour = new Date().getHours();
+  const greetEl = document.getElementById('time-greeting');
+  if (!greetEl) return;
+  if (hour < 12) greetEl.textContent = 'Good morning';
+  else if (hour < 17) greetEl.textContent = 'Good afternoon';
+  else greetEl.textContent = 'Good evening';
+}
+
+document.addEventListener('DOMContentLoaded', updateGreeting);
+</script>
+
+<!-- CONTACT HERO -->
+<div class="contact-hero">
+  <div class="container-lg" style="width:100%;">
+    <p class="section-label">Let's Connect</p>
+    <h1 class="section-title">
+      <span id="time-greeting">Hello</span>,<br>
+      <em>I'd love to hear from you.</em>
+    </h1>
+    <div class="gold-line"></div>
+    <p style="color:var(--ivory-muted); max-width:500px; font-size:0.92rem; line-height:1.9; margin-top:1rem;">
+      Whether you have an opportunity to share, a question about my work, or just 
+      want to say hello — my inbox is always open. I aim to respond within 48 hours.
+    </p>
+  </div>
+</div>
+
+<!-- CONTACT BODY -->
+<div class="container-lg">
+  <div class="contact-layout">
+
+    <!-- INFO COLUMN -->
+    <div class="contact-info">
+      <h2 class="contact-info-heading">
+        Let's start a<br>conversation.
+      </h2>
+      <p class="contact-info-text">
+        I'm currently open to full-time opportunities in corporate strategy, 
+        private equity, and investment banking. I'm also happy to connect with 
+        fellow MBA alumni, mentees, or anyone curious about a career in strategy consulting.
+      </p>
+
+      <div class="contact-detail">
+        <span class="contact-detail-label">Email</span>
+        <span class="contact-detail-value">josiemb.bc@gmail.com</span>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-detail-label">Phone</span>
+        <span class="contact-detail-value">+1 (234) 555-6677</span>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-detail-label">Location</span>
+        <span class="contact-detail-value">North Vancouver, BC — open to relocation</span>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-detail-label">Response</span>
+        <span class="contact-detail-value">Within 24–48 hours, typically faster</span>
+      </div>
+
+      <div class="contact-social">
+        <a href="https://linkedin.com" class="social-btn" title="LinkedIn">in</a>
+        <a href="mailto:josiemb.bc@gmail.com" class="social-btn" title="Email">@</a>
+        <a href="#" class="social-btn" title="Resume">cv</a>
+      </div>
+
+      <div style="margin-top:3rem; padding:2rem; background:var(--noir-card); border:1px solid var(--noir-border);">
+        <p style="font-family:var(--font-mono); font-size:0.62rem; color:var(--gold); letter-spacing:0.18em; text-transform:uppercase; margin-bottom:1rem;">Currently Available For</p>
+        <ul style="list-style:none; padding:0;">
+          <li style="font-size:0.85rem; color:var(--ivory-dim); padding:0.4rem 0; border-bottom:1px solid var(--noir-border); display:flex; align-items:center; gap:0.6rem;">
+            <span style="color:var(--gold); font-size:0.6rem;">◆</span> IT Strategy and Digital Transfomation roles
+          </li>
+          <li style="font-size:0.85rem; color:var(--ivory-dim); padding:0.4rem 0; border-bottom:1px solid var(--noir-border); display:flex; align-items:center; gap:0.6rem;">
+            <span style="color:var(--gold); font-size:0.6rem;">◆</span> Business and Data Analysis
+          </li>
+          <li style="font-size:0.85rem; color:var(--ivory-dim); padding:0.4rem 0; border-bottom:1px solid var(--noir-border); display:flex; align-items:center; gap:0.6rem;">
+            <span style="color:var(--gold); font-size:0.6rem;">◆</span> Enterprise application strategy, optimization, and support
+          </li>
+          <li style="font-size:0.85rem; color:var(--ivory-dim); padding:0.4rem 0; display:flex; align-items:center; gap:0.6rem;">
+            <span style="color:var(--gold); font-size:0.6rem;">◆</span> Software Development
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- FORM COLUMN -->
+    <div class="contact-form">
+      <p style="font-family:var(--font-mono); font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:2rem;">
+        Send a Message
+      </p>
+
+      <!-- CONTACT FORM -->
+      <form id="contact-form" onsubmit="handleSubmit(event)">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="name">Full Name *</label>
+            <input class="form-input" type="text" id="name" name="name"
+              placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address *</label>
+            <input class="form-input" type="email" id="email" name="email"
+              placeholder="jane@company.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="company">Company / Organization</label>
+            <input class="form-input" type="text" id="company" name="company"
+              placeholder="Acme Corp" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone Number</label>
+            <input class="form-input" type="tel" id="phone" name="phone"
+              placeholder="+1 (212) 555-0100" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="reason">Reason for Reaching Out *</label>
+          <select class="form-select" id="reason" name="reason" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="job">Job Opportunity — Full-time</option>
+            <option value="consulting">Consulting / Advisory Project</option>
+            <option value="internship">Internship or Contract Role</option>
+            <option value="mentorship">Mentorship Request</option>
+            <option value="speaking">Speaking / Panel Invitation</option>
+            <option value="collaboration">Research or Collaboration</option>
+            <option value="alumni">Alumni Network</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="subject">Subject</label>
+          <input class="form-input" type="text" id="subject" name="subject"
+            placeholder="Brief subject line" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="message">Your Message *</label>
+          <textarea class="form-textarea" id="message" name="message"
+            placeholder="Tell me what's on your mind. I read every message personally." required></textarea>
+        </div>
+
+        <div class="form-group" style="display:flex; align-items:flex-start; gap:0.8rem; margin-top:1.5rem;">
+          <input type="checkbox" id="consent" name="consent" required
+            style="margin-top:4px; accent-color:var(--gold); width:14px; height:14px; flex-shrink:0;" />
+          <label for="consent" style="font-size:0.78rem; color:var(--ivory-muted); line-height:1.6; cursor:pointer;">
+            I consent to my submitted information being used to respond to my inquiry.
+            I understand my data will not be shared with third parties.
+          </label>
+        </div>
+
+        <button type="submit" class="form-submit">
+          <span>Send Message</span>
+        </button>
+
+      </form>
+
+      <!-- SUCCESS STATE -->
+      <div class="form-success" id="form-success">
+        <div style="font-size:2rem; margin-bottom:1rem;">✦</div>
+        <h3>Thank you, <span id="success-name">friend</span>.</h3>
+        <p>Your message has been received. I'll be in touch within 24–48 hours.</p>
+        <div style="margin-top:2rem; padding-top:2rem; border-top:1px solid var(--gold-dim);">
+          <p style="font-family:var(--font-mono); font-size:0.65rem; color:var(--ivory-muted); letter-spacing:0.15em;">
+            WHILE YOU WAIT — EXPLORE MORE
+          </p>
+          <div style="display:flex; gap:1rem; margin-top:1.2rem; justify-content:center;">
+            <a href="projects.html" class="btn-outline">View Projects</a>
+            <a href="resume.html" class="btn-outline">Read CV</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- CLOSING BAND -->
+<div style="background:var(--noir-mid); border-top:1px solid var(--noir-border); padding:4rem 0; text-align:center;">
+  <div class="container-md">
+    <p style="font-family:var(--font-display); font-size:1.8rem; font-weight:300; color:var(--ivory); margin-bottom:0.8rem;">
+      Helping others solve problems and create impact starts with <em>a single message.</em>
+    </p>
+    <p style="font-family:var(--font-mono); font-size:0.68rem; color:var(--ivory-muted); letter-spacing:0.15em;">
+      JOSIE BUNO · MBA · ucw '26 · VANCOUVER
+    </p>
+  </div>
+</div>
+```

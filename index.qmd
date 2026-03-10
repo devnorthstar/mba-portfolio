@@ -1,0 +1,118 @@
+---
+title: "Josie Buno — MBA Portfolio"
+format:
+  html:
+    theme: quartz
+    css: assets/styles.css
+    page-layout: full
+    respect-user=color-scheme: true
+    toc: false
+
+
+---
+
+```{=html}
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">MBA Portfolio · Class of 2026</p>
+    <h1 class="hero-name">
+      Josie
+      <span>Buno</span>
+          </h1>
+    <p class="hero-subtitle">IT Strategist|Business & Data Analyst|Digital Transformation</p>
+    <p class="hero-desc">
+      Transforming complex business challenges into clear, data-driven decisions.
+      Former management consultant with a passion for sustainable growth and 
+      organizational transformation.
+    </p>
+    <div class="hero-cta">
+      <a href="projects.html" class="btn-gold">View Case Studies</a>
+      <a href="resume.html" class="btn-outline">Download CV</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image-placeholder">
+      <!-- <div class="hero-monogram">JB</div> -->
+      <img src="assets/Josie.jpeg" alt="" style="width: 100%;" class="hero-image">
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="container-lg">
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-number">20+</span>
+      <span class="stat-label">Years Experience</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">12</span>
+      <span class="stat-label">Projects Completed</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">3</span>
+      <span class="stat-label">Industries</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="about-section">
+  <div class="container-lg">
+    <div class="about-grid">
+      <div class="about-sidebar">
+        <p class="section-label">About</p>
+        <div class="gold-line"></div>
+        <p><strong style="color:var(--ivory-dim)">Education</strong><br>
+        University Canada West<br>
+        MBA · 2024–2026</p>
+        <br>
+        <p><strong style="color:var(--ivory-dim)">Undergraduate</strong><br>
+        Capilano University<br>
+        Diploma in Business Admin · 2021</p>
+        <br>
+        <p><strong style="color:var(--ivory-dim)">Undergraduate</strong><br>
+        Polytechnic University of the Philippines<br>
+        Bachelor in Data Processing Management</p>
+        <br>
+        <p><strong style="color:var(--ivory-dim)">Based in</strong><br>
+        North Vancouver, BC</p>
+        <br>
+        <p><strong style="color:var(--ivory-dim)">Open to</strong><br>
+        IT Strategy, Data Anaysis,<br>
+        Application Support</p>
+      </div>
+
+      <div class="about-content">
+        <p class="about-lead">
+          A strategist at heart, combining technological expertise with a deep understanding of business dynamics, and the persistent belief that <em>the best decisions come from understanding people as much as numbers.</em>
+        </p>
+
+        <p class="about-body">
+          I spent more than 20 years at Philippine Daily Inquirer working with different divisions and affiliate companies. My work focused on IT corporate strategy, budgeting, systems development and implementation.
+        </p>
+
+        <p class="about-body">
+          The UCW MBA gave me tools I didn't know I was missing: a deeper business analytics vocabulary, exposure to entrepreneurial thinking, and a cohort of peers who challenged my assumptions daily. I will graduate with concentrations in Business Analytics and Strategic Management.
+        </p>
+
+        <p class="about-body">
+          Outside work, I'm an amateur guitar player, a traveller, and an advocate for first-generation professional development. I believe the most valuable thing an MBA can offer is not a credential — it's a recalibration of perspective.
+        </p>
+
+        <div class="education-chips">
+          <span class="tag">IT Strategy</span>
+          <span class="tag">Software Development</span>
+          <span class="tag">IT Budgeting</span>
+          <span class="tag">Systems Design</span>
+          <span class="tag">SLDC</span>
+          <span class="tag">Data Analytics</span>
+          <span class="tag">Data Migration</span>
+          <span class="tag">AI Enthusiast</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+```

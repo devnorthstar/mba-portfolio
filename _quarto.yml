@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Josie Buno | MBA Portfolio"
+  favicon: "assets/favicon.ico"
+  navbar:
+    background: "#0a0a0f"
+    foreground: "#f0ece0"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Resume"
+        href: resume.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Skills"
+        href: skills.qmd
+      - text: "Contact"
+        href: contact.qmd
+    right:
+      - icon: linkedin
+        href: "https://linkedin.com"
+        aria-label: LinkedIn
+
+format:
+  html:
+    theme: cosmo
+    css: assets/styles.css
+    toc: false
+    page-layout: full
+    highlight-style: quartz

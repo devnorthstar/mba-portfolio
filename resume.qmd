@@ -1,0 +1,208 @@
+---
+title: "Resume"
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+```{=html}
+<!-- RESUME HERO -->
+<div class="resume-hero">
+  <div class="container-md">
+    <p class="section-label">Resume</p>
+    <h1 class="section-title">Josie <em>Buno</em></h1>
+    <div class="gold-line"></div>
+    <p style="color:var(--ivory-muted); font-size:0.9rem; max-width:600px;">
+      Results-driven and detailed-oriented professional passionate to pursue a long-term career in a data science role. Proven track record of designing and implementing solutions, coupled with exceptional analytical and problem-solving skills. Demonstrated ability to collaborate with cross-functional teams to achieve project objectives. Committed to leveraging technical expertise to drive business growth and enhance operational efficiency.
+    </p>
+    <div style="margin-top:2rem;">
+      <a href="#" class="btn-gold" onclick="window.print(); return false;">Download PDF</a>
+    </div>
+  </div>
+</div>
+
+<!-- RESUME BODY -->
+<div class="container-lg">
+  <div class="resume-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="resume-sidebar">
+
+      <div class="resume-sidebar-section">
+        <p class="sidebar-heading">Contact</p>
+        <div class="contact-item">
+          <span class="contact-item-label">Email</span>
+          <span class="contact-item-value">josiemb.bc@gmail.com</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Phone</span>
+          <span class="contact-item-value">+1 (234) 555-6677</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">City</span>
+          <span class="contact-item-value">North Vancouver, BC</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">LinkedIn</span>
+          <span class="contact-item-value">/in/josiemb</span>
+        </div>      </div>
+
+      <div class="resume-sidebar-section">
+        <p class="sidebar-heading">Core Skills</p>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>IT Management & Strategic Planning</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:95%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Software Development Lifecycle</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Database Administration & Integration</span><span>88%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Data Analytics</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>System Design</span><span>92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:92%"></div></div>
+        </div>
+      </div>
+
+      <div class="resume-sidebar-section">
+        <p class="sidebar-heading">Languages</p>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>English</span><span>Fluent</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:100%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Tagalog</span><span>Native</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>French</span><span>Beginner</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:65%"></div></div>
+        </div>
+      </div>
+
+      <div class="resume-sidebar-section">
+        <p class="sidebar-heading">Interests</p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+          <span class="tag">Running</span>
+          <span class="tag">Bowling</span>
+          <span class="tag">Travelling</span>
+          <span class="tag">First-Gen Mentoring</span>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="resume-main">
+
+      <!-- EDUCATION -->
+      <div class="resume-section">
+        <h2 class="resume-section-heading">
+          <span class="num">01 /</span> Education
+        </h2>
+
+        <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">Master of Business Administration</span>
+            <span class="exp-date">2024 — 2026</span>
+          </div>
+          <p class="exp-company">University Canada West · Vancouver, BC</p>
+          <ul class="exp-bullets">
+            <li>Concentrations in Business Analytics and Strategic Management</li>
+            <li>Dean's List</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">Diploma in Business Administration</span>
+            <span class="exp-date">2019 — 2021</span>
+          </div>
+          <p class="exp-company">Capilano University · Vancouver, BC</p>
+          <ul class="exp-bullets">
+            <li>Student Digital Ambassador</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">Bachelor in Data Processing Management</span>
+            </div>
+          <p class="exp-company">Polytechnic University of the Philippines · Manila, Philippines</p>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE -->
+      <div class="resume-section">
+        <h2 class="resume-section-heading">
+          <span class="num">02 /</span> Professional Experience
+        </h2>
+
+        <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">Sample Prep Technician</span>
+            <span class="exp-date">Oct 2025 - present</span>
+          </div>
+          <p class="exp-company">ALS Canada Ltd. · North Vancouver, BC</p>
+          <ul class="exp-bullets">
+            <li>Perform various sample preparation tasks, including quality control, Terraspec scanning, pXRF, vegetation and pulp handling</li>
+            <li>Design Excel sheet for easy logging of samples (from manual logging).</li>
+            <li>Maintain production logs, ensured lab cleanliness, and trained new employees on preparation procedures.</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">GEMS Support Specialist</span>
+            <span class="exp-date">2022 - 2024pan>
+          </div>
+          <p class="exp-company">ALS Canada Ltd. · North Vancouver, BC</p>
+          <ul class="exp-bullets">
+            <li>Provided comprehensive internal and external client support globally, including troubleshooting for Laboratory Management System (GEMS) and its associated systems</li>
+            <li>Collaborated on user requirements and specifications for new modules, managed data maintenance, and created custom documents using XML and XSL</li>
+            <li>Prioritized service tickets and resolved client issues in a timely manner</li>
+            <li>Utilized tools such as ManageEngine for ticketing, Oracle SQL Developer for scripting, Visual Studio,  and Azure DevOps for deployment</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">Divisional/Departmental Assistant</span>
+            <span class="exp-date">2021 — 2022</span>
+          </div>
+          <p class="exp-company">Capilano University · North Vancouver, BC</p>
+          <ul class="exp-bullets">
+            <li>Participated in meetings by preparing agendas and minutes, organized events and sessions, and efficiently maintained records using databases and spreadsheets</li>
+            <li>Worked closely with the Registrar’s office to investigate and resolve any record-related issues</li>
+            <li>•	Served as a key liaison, improving communication and collaboration between the university, prospective students, current students, and faculty</li>
+          </ul>
+        </div>
+
+         <div class="experience-item">
+          <div class="exp-header">
+            <span class="exp-title">Asst. Vice President-IT Department</span>
+            <span class="exp-date">2013 — 2019</span>
+          </div>
+          <p class="exp-company">Philippine Daily Inquirer · Makati, Metro Manila</p>
+          <ul class="exp-bullets">
+            <li>Led a team of 30 staff members across 7 diverse departments, fostering efficient operations and collaborative teamwork</li>
+            <li>Developed the strategic direction for the information systems plan, including technology deployment strategies and management of departmental budgets</li>
+            <li>Managed all aspects of information technology and network systems, covering IT infrastructure, wireless communications, PC systems, local networks, and mobile environments</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+</div>
+```

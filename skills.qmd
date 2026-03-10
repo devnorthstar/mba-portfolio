@@ -1,0 +1,133 @@
+---
+title: "Skills"
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+```{=html}
+<!-- SKILLS HERO -->
+<div class="skills-hero">
+  <div class="container-lg">
+    <p class="section-label">Competencies</p>
+    <h1 class="section-title">Skills &<br><em>Certifications</em></h1>
+    <div class="gold-line"></div>
+    <p style="color:var(--ivory-muted); max-width:520px; font-size:0.92rem; line-height:1.8;">
+      A functional map of the hard and soft skills accumulated across consulting, 
+      finance, and graduate study — and the credentials that validate them.
+    </p>
+  </div>
+</div>
+
+<!-- BUSINESS SKILLS -->
+<section class="skills-section">
+  <div class="container-lg">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem;">
+
+      <div class="skills-category">
+        <div class="skills-category-header">
+          <div class="skills-category-icon">📊</div>
+          <div>
+            <p class="skills-category-title">Strategy & Analytics</p>
+            <p class="skills-category-sub">Core MBA competencies</p>
+          </div>
+        </div>
+        <div class="skills-pills">
+          <span class="skill-pill highlight">Corporate Strategy</span>
+          <span class="skill-pill highlight">Digital Transformation</span>
+          <span class="skill-pill highlight">Financial Management</span>
+          <span class="skill-pill">Machine Learning Tools and Techniques</span>
+          <span class="skill-pill">Project Management</span>
+          <span class="skill-pill">Cloud Computing Technologies</span>
+          <span class="skill-pill">Operations Management</span>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <div class="skills-category-header">
+          <div class="skills-category-icon">💹</div>
+          <div>
+            <p class="skills-category-title">Finance & Modeling</p>
+            <p class="skills-category-sub">Quantitative expertise</p>
+          </div>
+        </div>
+        <div class="skills-pills">
+          <span class="skill-pill highlight">Financial Modeling</span>
+          <span class="skill-pill highlight">LBO Modeling</span>
+          <span class="skill-pill highlight">DCF Valuation</span>
+          <span class="skill-pill">3-Statement Modeling</span>
+          <span class="skill-pill">Comparable Company Analysis</span>
+          <span class="skill-pill">Precedent Transactions</span>
+          <span class="skill-pill">Portfolio Management</span>
+          <span class="skill-pill">ESG Financial Analysis</span>
+          <span class="skill-pill">Unit Economics</span>
+          <span class="skill-pill">Capital Allocation</span>
+          <span class="skill-pill">Risk Modeling</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS & TECH SKILLS -->
+<section class="skills-section">
+  <div class="container-lg">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem;">
+
+      <div class="skills-category">
+        <div class="skills-category-header">
+          <div class="skills-category-icon">🛠</div>
+          <div>
+            <p class="skills-category-title">Tools & Technology</p>
+            <p class="skills-category-sub">Software proficiency</p>
+          </div>
+        </div>
+        <div class="skills-pills">
+          <span class="skill-pill highlight">Microsoft Excel / VBA</span>
+          <span class="skill-pill highlight">PowerPoint</span>
+          <span class="skill-pill">Tableau</span>
+          <span class="skill-pill">Power BI</span>
+          <span class="skill-pill">Python (Pandas, NumPy)</span>
+          <span class="skill-pill">SQL</span>
+          <span class="skill-pill">XML and XSL</span>
+          <span class="skill-pill">Oracle SQL Developer</span>
+          <span class="skill-pill">MS SQL</span>
+          <span class="skill-pill">Visual Studio</span>
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">Quarto / R Markdown</span>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <div class="skills-category-header">
+          <div class="skills-category-icon">🤝</div>
+          <div>
+            <p class="skills-category-title">Leadership & Soft Skills</p>
+            <p class="skills-category-sub">Interpersonal & executive presence</p>
+          </div>
+        </div>
+        <div class="skills-pills">
+          <span class="skill-pill highlight">Stakeholder Management</span>
+          <span class="skill-pill">Cross-Functional Leadership</span>
+          <span class="skill-pill">Team Building</span>
+          <span class="skill-pill">Coaching & Mentoring</span>
+          <span class="skill-pill">Client Relationship Mgmt</span>
+          <span class="skill-pill">Structured Problem-Solving</span>
+          <span class="skill-pill">Storytelling with Data</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+```
